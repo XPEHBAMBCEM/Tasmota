@@ -1,0 +1,7 @@
+#ifndef _USER_CONFIG_OVERRIDE_H_
+#define _USER_CONFIG_OVERRIDE_H_
+#define USE_DS18x20
+#define DS18x20_USE_ID_ALIAS
+#define USE_DHT
+#define USE_SONOFF_MS01
+#endif
